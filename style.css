@@ -1,0 +1,30 @@
+body{
+    background-color: lightgray;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+td{
+    width: 70px;
+    height: 70px;
+    font-size: 40px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+/* White Boxes */
+tr:nth-child(odd) td:nth-child(odd),
+tr:nth-child(even) td:nth-child(even){
+    background-color: white;
+}
+
+/* Black Boxes */
+tr:nth-child(odd) td:nth-child(even),
+tr:nth-child(even) td:nth-child(odd){
+    background-color: gray;
+}
